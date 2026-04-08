@@ -1,0 +1,83 @@
+{
+  "issuer": "BNP Paribas",
+  "product_name": "EuroStoxx 50 Memory Coupon Note due February 2027",
+  "product_type": "memory_coupon_note",
+  "trade_date": "2025-01-15",
+  "issue_date": "2025-02-03",
+  "final_valuation_date": "2027-01-29",
+  "maturity_date": "2027-02-03",
+  "currency": "USD",
+  "denomination": "1000",
+  "issue_price": "100",
+  "underlier": {
+    "type": "single",
+    "components": [
+      {
+        "reference": "EuroStoxx 50",
+        "asset_class": "equity_index",
+        "initial_level": "4200",
+        "weight": "1.0",
+        "ticker": "SX5E",
+        "exchange": "EUREX"
+      }
+    ],
+    "observation_type": "closing"
+  },
+  "payoff": {
+    "protection_type": "buffer",
+    "protection_level": "0.70",
+    "barrier_type": null,
+    "downside_leverage": "1.0",
+    "participation_rate": "1.0",
+    "cap_level": null,
+    "worst_of": false,
+    "settlement_type": "cash"
+  },
+  "coupon": {
+    "type": "memory",
+    "annualized_rate": "0.10",
+    "frequency": "quarterly",
+    "barrier": "0.70",
+    "memory": true,
+    "observation_dates": [
+      "2025-05-05",
+      "2025-08-04",
+      "2025-11-03",
+      "2026-02-02",
+      "2026-05-04",
+      "2026-08-03",
+      "2026-11-02",
+      "2027-01-29"
+    ],
+    "payment_dates": [
+      "2025-05-07",
+      "2025-08-06",
+      "2025-11-05",
+      "2026-02-04",
+      "2026-05-06",
+      "2026-08-05",
+      "2026-11-04",
+      "2027-02-03"
+    ],
+    "payment_delay_days": 2
+  },
+  "autocall": {
+    "trigger_level": "1.00",
+    "trigger_type": "at_or_above",
+    "observation_frequency": "quarterly",
+    "observation_dates": [
+      "2025-05-05",
+      "2025-08-04",
+      "2025-11-03",
+      "2026-02-02",
+      "2026-05-04",
+      "2026-08-03",
+      "2026-11-02"
+    ],
+    "call_premium_type": "none",
+    "call_premium": null,
+    "step_down": false,
+    "step_down_schedule": null,
+    "first_observation": "2025-05-05"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "issuer": "Barclays",
+  "product_name": "Apple Inc. Reverse Convertible Note due February 2026",
+  "product_type": "reverse_convertible",
+  "trade_date": "2025-01-15",
+  "issue_date": "2025-02-03",
+  "final_valuation_date": "2026-01-30",
+  "maturity_date": "2026-02-03",
+  "currency": "USD",
+  "denomination": "1000",
+  "issue_price": "100",
+  "underlier": {
+    "type": "single",
+    "components": [
+      {
+        "reference": "AAPL",
+        "asset_class": "single_stock",
+        "initial_level": "185.00",
+        "weight": "1.0",
+        "ticker": "AAPL",
+        "exchange": "NASDAQ"
+      }
+    ],
+    "observation_type": "closing"
+  },
+  "payoff": {
+    "protection_type": "barrier",
+    "protection_level": "0.75",
+    "barrier_type": "european",
+    "downside_leverage": "1.0",
+    "participation_rate": "1.0",
+    "cap_level": null,
+    "worst_of": false,
+    "settlement_type": "physical"
+  },
+  "coupon": {
+    "type": "fixed",
+    "annualized_rate": "0.12",
+    "frequency": "quarterly",
+    "barrier": null,
+    "memory": false,
+    "observation_dates": [
+      "2025-05-05",
+      "2025-08-04",
+      "2025-11-03",
+      "2026-01-30"
+    ],
+    "payment_dates": [
+      "2025-05-07",
+      "2025-08-06",
+      "2025-11-05",
+      "2026-02-03"
+    ],
+    "payment_delay_days": 2
+  }
+}

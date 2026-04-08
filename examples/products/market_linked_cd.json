@@ -1,0 +1,36 @@
+{
+  "issuer": "Goldman Sachs",
+  "product_name": "S&P 500 Market Linked CD due February 2030",
+  "product_type": "market_linked_cd",
+  "trade_date": "2025-01-15",
+  "issue_date": "2025-02-03",
+  "final_valuation_date": "2030-01-31",
+  "maturity_date": "2030-02-03",
+  "currency": "USD",
+  "denomination": "1000",
+  "issue_price": "100",
+  "underlier": {
+    "type": "single",
+    "components": [
+      {
+        "reference": "SPX",
+        "asset_class": "equity_index",
+        "initial_level": "4800",
+        "weight": "1.0",
+        "ticker": "SPX",
+        "exchange": "CBOE"
+      }
+    ],
+    "observation_type": "closing"
+  },
+  "payoff": {
+    "protection_type": "full",
+    "protection_level": "1.00",
+    "barrier_type": null,
+    "downside_leverage": "1.0",
+    "participation_rate": "1.0",
+    "cap_level": "1.40",
+    "worst_of": false,
+    "settlement_type": "cash"
+  }
+}

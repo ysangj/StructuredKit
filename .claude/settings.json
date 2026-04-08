@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(venv/bin/python -m pytest tests/test_coupon.py tests/test_autocall.py -v)",
+      "Bash(venv/bin/python -m pytest tests/ -v)",
+      "Bash(venv/bin/python -m pytest tests/ -v --tb=short)",
+      "Bash(xargs -I{} basename {})",
+      "Bash(sed -i '' 's/from \\\\.autocall import AutocallSchedule/from .autocall_schedule import AutocallSchedule/g' src/structuredkit/models/__init__.py)",
+      "Bash(sed -i '' 's/from \\\\.coupon import CouponSchedule/from .coupon_schedule import CouponSchedule/g' src/structuredkit/models/__init__.py)",
+      "Bash(sed -i '' 's/from \\\\.autocall import AutocallSchedule/from .autocall_schedule import AutocallSchedule/g' src/structuredkit/models/product.py)",
+      "Bash(sed -i '' 's/from \\\\.coupon import CouponSchedule/from .coupon_schedule import CouponSchedule/g' src/structuredkit/models/product.py)",
+      "Bash(sed -i '' 's/from \\\\.coupon import CouponEngine/from .coupon_engine import CouponEngine/g' src/structuredkit/engine/__init__.py)"
+    ]
+  }
+}

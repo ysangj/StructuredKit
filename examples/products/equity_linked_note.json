@@ -1,0 +1,36 @@
+{
+  "issuer": "UBS",
+  "product_name": "Tesla Inc. Equity Linked Note due August 2026",
+  "product_type": "equity_linked_note",
+  "trade_date": "2025-01-15",
+  "issue_date": "2025-02-03",
+  "final_valuation_date": "2026-07-31",
+  "maturity_date": "2026-08-03",
+  "currency": "USD",
+  "denomination": "1000",
+  "issue_price": "100",
+  "underlier": {
+    "type": "single",
+    "components": [
+      {
+        "reference": "TSLA",
+        "asset_class": "single_stock",
+        "initial_level": "250.00",
+        "weight": "1.0",
+        "ticker": "TSLA",
+        "exchange": "NASDAQ"
+      }
+    ],
+    "observation_type": "closing"
+  },
+  "payoff": {
+    "protection_type": "none",
+    "protection_level": null,
+    "barrier_type": null,
+    "downside_leverage": "1.0",
+    "participation_rate": "1.0",
+    "cap_level": null,
+    "worst_of": false,
+    "settlement_type": "cash"
+  }
+}

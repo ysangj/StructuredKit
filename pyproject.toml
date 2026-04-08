@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "structuredkit"
+version = "0.1.0"
+description = "Standardized data schema, lifecycle engine, and validation toolkit for structured financial products"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+dependencies = [
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+market-data = ["yfinance"]
+parsing = ["pdfplumber"]
+dataframe = ["pandas"]
+all = ["yfinance", "pdfplumber", "pandas"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"

@@ -1,0 +1,66 @@
+{
+  "issuer": "HSBC",
+  "product_name": "Worst-of Barrier Note AAPL/MSFT/GOOGL due February 2026",
+  "product_type": "worst_of_barrier_note",
+  "trade_date": "2025-01-15",
+  "issue_date": "2025-02-03",
+  "final_valuation_date": "2026-01-30",
+  "maturity_date": "2026-02-03",
+  "currency": "USD",
+  "denomination": "1000",
+  "issue_price": "100",
+  "underlier": {
+    "type": "worst_of",
+    "components": [
+      {
+        "reference": "AAPL",
+        "asset_class": "single_stock",
+        "initial_level": "185.00",
+        "weight": "0.3333",
+        "ticker": "AAPL",
+        "exchange": "NASDAQ"
+      },
+      {
+        "reference": "MSFT",
+        "asset_class": "single_stock",
+        "initial_level": "375.00",
+        "weight": "0.3334",
+        "ticker": "MSFT",
+        "exchange": "NASDAQ"
+      },
+      {
+        "reference": "GOOGL",
+        "asset_class": "single_stock",
+        "initial_level": "140.00",
+        "weight": "0.3333",
+        "ticker": "GOOGL",
+        "exchange": "NASDAQ"
+      }
+    ],
+    "observation_type": "closing"
+  },
+  "payoff": {
+    "protection_type": "barrier",
+    "protection_level": "0.60",
+    "barrier_type": "american",
+    "downside_leverage": "1.0",
+    "participation_rate": "1.0",
+    "cap_level": null,
+    "worst_of": true,
+    "settlement_type": "cash"
+  },
+  "coupon": {
+    "type": "fixed",
+    "annualized_rate": "0.15",
+    "frequency": "annual",
+    "barrier": null,
+    "memory": false,
+    "observation_dates": [
+      "2026-01-30"
+    ],
+    "payment_dates": [
+      "2026-02-03"
+    ],
+    "payment_delay_days": 2
+  }
+}
